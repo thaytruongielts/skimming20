@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Giảng Tương Tác: Luyện IELTS Reading - 20 Slides</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .lesson-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+        }
+        .slide-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+        .reading-passage {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            margin-top: 1.5rem;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        .option-label {
+            display: block;
+            background-color: #edf2f7;
+            padding: 0.8rem 1.25rem;
+            margin-bottom: 0.75rem;
+            border-radius: 0.75rem;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease;
+            font-size: 1rem;
+            color: #4a5568;
+            border: 1px solid #e2e8f0;
+        }
+        .option-label:hover {
+            background-color: #e2e8f0;
+            transform: translateY(-2px);
+        }
+        .option-input:checked + .option-label {
+            background-color: #63b3ed;
+            color: white;
+            border-color: #4299e1;
+            box-shadow: 0 4px 6px rgba(66, 153, 225, 0.3);
+        }
+        .option-input {
+            display: none;
+        }
+        .button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .button:hover:enabled {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .quiz-check-button {
+            background-color: #dc2626;
+            color: white;
+        }
+        .quiz-check-button:hover:enabled {
+            background-color: #b91c1c;
+        }
+        .lesson-nav-button {
+            background-color: #48bb78;
+            color: white;
+        }
+        .lesson-nav-button:hover:enabled {
+            background-color: #38a169;
+        }
+        .feedback-message {
+            margin-top: 1rem;
+            padding: 0.8rem;
+            border-radius: 0.75rem;
+            font-weight: 600;
+            text-align: center;
+            font-size: 1rem;
+        }
+        .feedback-correct {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .feedback-incorrect {
+            background-color: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        .final-message {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .restart-button {
+            background-color: #f6ad55;
+            color: white;
+            margin-top: 1rem;
+        }
+        .restart-button:hover:enabled {
+            background-color: #ed8936;
+        }
+    </style>
+</head>
+<body>
+    <div class="lesson-container">
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-6">Bài Giảng Tương Tác: Luyện IELTS Reading - 20 Slides</h1>
+
+        <div id="lesson-slides">
+            <div id="slide-0" class="lesson-slide">
+                <h2 class="slide-title">Slide 1: Giới thiệu</h2>
+                <p class="slide-content">Chào mừng bạn đến với 20 bài luyện tập Skimming và Scanning trong IELTS Reading. Mỗi bài tập sẽ giúp bạn thành thạo một trong hai kỹ năng này để tiết kiệm thời gian làm bài hiệu quả nhất.</p>
+                <p class="slide-content">**Skimming** là đọc lướt để nắm ý chính, trong khi **Scanning** là đọc dò để tìm thông tin cụ thể.</p>
+                <p class="slide-content">Hãy cùng bắt đầu nào!</p>
+            </div>
+
+            <div id="slide-1" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 2: Bài đọc 1 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính. Bạn có 45 giây!</p>
+                <div class="reading-passage">
+                    The invention of the wheel is one of the most significant technological advancements in human history. Its origin dates back to ancient Mesopotamia, around 3500 BC. Initially, the wheel was not used for transportation but for pottery, as a potter's wheel. It revolutionized how goods were manufactured and transported, enabling the construction of chariots and other wheeled vehicles. This innovation drastically improved agricultural efficiency and facilitated trade over long distances, laying the groundwork for complex urban societies and civilizations.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ý chính của đoạn văn là gì?</p>
+                    <div id="quiz-1-options" class="mb-4">
+                        <input type="radio" name="quiz1" id="q1o1" value="A" class="option-input"><label for="q1o1" class="option-label">A. The impact of the wheel on trade and civilization.</label>
+                        <input type="radio" name="quiz1" id="q1o2" value="B" class="option-input"><label for="q1o2" class="option-label">B. The use of the wheel in pottery in ancient Mesopotamia.</label>
+                        <input type="radio" name="quiz1" id="q1o3" value="C" class="option-input"><label for="q1o3" class="option-label">C. The difference between a potter's wheel and a transport wheel.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="1" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-1"></div>
+                </div>
+            </div>
+
+            <div id="slide-2" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 3: Bài đọc 2 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    Mount Kilimanjaro, a dormant volcano in Tanzania, is the highest mountain in Africa, standing at **5,895 metres** (19,341 feet) above sea level. It is the world's largest free-standing mountain. Despite its location near the equator, its summit is covered in a shrinking glacier. The first recorded ascent to the summit was made by **Hans Meyer and Ludwig Purtscheller** in **1889**.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ai là người đầu tiên chinh phục đỉnh núi này?</p>
+                    <div id="quiz-2-options" class="mb-4">
+                        <input type="radio" name="quiz2" id="q2o1" value="A" class="option-input"><label for="q2o1" class="option-label">A. Hans Meyer and Ludwig Purtscheller</label>
+                        <input type="radio" name="quiz2" id="q2o2" value="B" class="option-input"><label for="q2o2" class="option-label">B. Vespasian</label>
+                        <input type="radio" name="quiz2" id="q2o3" value="C" class="option-input"><label for="q2o3" class="option-label">C. The Flavian dynasty</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="2" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-2"></div>
+                </div>
+            </div>
+
+            <div id="slide-3" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 4: Bài đọc 3 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    The discovery of penicillin by Alexander Fleming in 1928 marked a turning point in modern medicine. At the time, bacterial infections were often fatal, and there were few effective treatments. Fleming noticed that a mold, Penicillium notatum, had accidentally contaminated a petri dish and was killing the bacteria around it. His discovery paved the way for the development of antibiotics, saving millions of lives and forever changing the way diseases are treated. The drug was mass-produced during World War II, further cementing its importance.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Nội dung chính của đoạn văn là gì?</p>
+                    <div id="quiz-3-options" class="mb-4">
+                        <input type="radio" name="quiz3" id="q3o1" value="A" class="option-input"><label for="q3o1" class="option-label">A. The timeline of World War II and its impact on medicine.</label>
+                        <input type="radio" name="quiz3" id="q3o2" value="B" class="option-input"><label for="q3o2" class="option-label">B. The accidental discovery of penicillin and its revolutionary impact on medicine.</label>
+                        <input type="radio" name="quiz3" id="q3o3" value="C" class="option-input"><label for="q3o3" class="option-label">C. The life story of Alexander Fleming.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="3" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-3"></div>
+                </div>
+            </div>
+
+            <div id="slide-4" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 5: Bài đọc 4 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The Suez Canal is an artificial sea-level waterway in Egypt, connecting the Mediterranean Sea and the Red Sea. It provides the shortest maritime route between Europe and Asia. The canal officially opened in **November 1869**, after **10 years** of construction. Managed by the Suez Canal Authority (SCA), it is one of the most heavily used shipping lanes in the world, facilitating trade worth billions of dollars annually.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Kênh đào Suez được khai trương chính thức vào tháng nào?</p>
+                    <div id="quiz-4-options" class="mb-4">
+                        <input type="radio" name="quiz4" id="q4o1" value="A" class="option-input"><label for="q4o1" class="option-label">A. 1869</label>
+                        <input type="radio" name="quiz4" id="q4o2" value="B" class="option-input"><label for="q4o2" class="option-label">B. November</label>
+                        <input type="radio" name="quiz4" id="q4o3" value="C" class="option-input"><label for="q4o3" class="option-label">C. 10 years</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="4" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-4"></div>
+                </div>
+            </div>
+
+            <div id="slide-5" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 6: Bài đọc 5 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    The concept of artificial intelligence (AI) has been a topic of scientific speculation and science fiction for decades, but it has only recently become a tangible reality with widespread applications. AI systems are now used in everything from medical diagnosis to automated customer service and self-driving cars. This rapid advancement, however, has raised ethical concerns about job displacement, data privacy, and the potential for biased algorithms. The ongoing debate centers on how to harness the benefits of AI while mitigating its risks.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ý chính của đoạn văn là gì?</p>
+                    <div id="quiz-5-options" class="mb-4">
+                        <input type="radio" name="quiz5" id="q5o1" value="A" class="option-input"><label for="q5o1" class="option-label">A. The ethical challenges and benefits of artificial intelligence.</label>
+                        <input type="radio" name="quiz5" id="q5o2" value="B" class="option-input"><label for="q5o2" class="option-label">B. The different types of AI applications in modern society.</label>
+                        <input type="radio" name="quiz5" id="q5o3" value="C" class="option-input"><label for="q5o3" class="option-label">C. The history of AI from science fiction to reality.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="5" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-5"></div>
+                </div>
+            </div>
+
+            <div id="slide-6" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 7: Bài đọc 6 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The ancient city of Troy, located in modern-day Turkey, is a site of immense archaeological importance. It is famously known for being the setting of the Trojan War described in Homer's Iliad. The city was excavated by German archaeologist **Heinrich Schliemann** in the **1870s**, who discovered several layers of ruins, indicating that the city was built and rebuilt multiple times throughout history. This discovery provided concrete evidence of a city that was once thought to be purely mythical.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ai là người đã khai quật thành phố Troy?</p>
+                    <div id="quiz-6-options" class="mb-4">
+                        <input type="radio" name="quiz6" id="q6o1" value="A" class="option-input"><label for="q6o1" class="option-label">A. Homer</label>
+                        <input type="radio" name="quiz6" id="q6o2" value="B" class="option-input"><label for="q6o2" class="option-label">B. Heinrich Schliemann</label>
+                        <input type="radio" name="quiz6" id="q6o3" value="C" class="option-input"><label for="q6o3" class="option-label">C. The Iliad</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="6" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-6"></div>
+                </div>
+            </div>
+
+            <div id="slide-7" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 8: Bài đọc 7 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    The human brain is a marvel of biological engineering, controlling all aspects of our body and mind. It is composed of billions of neurons that communicate through electrical and chemical signals. The brain is organized into different regions, with each area responsible for specific functions, such as the cerebral cortex for thought and language, the cerebellum for balance and movement, and the hippocampus for memory formation. This complex organization allows the brain to process information at an incredible speed and coordinate all our daily activities.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Nội dung chính của đoạn văn là gì?</p>
+                    <div id="quiz-7-options" class="mb-4">
+                        <input type="radio" name="quiz7" id="q7o1" value="A" class="option-input"><label for="q7o1" class="option-label">A. The specific functions of the cerebral cortex.</label>
+                        <input type="radio" name="quiz7" id="q7o2" value="B" class="option-input"><label for="q7o2" class="option-label">B. The intricate structure and functions of the human brain.</label>
+                        <input type="radio" name="quiz7" id="q7o3" value="C" class="option-input"><label for="q7o3" class="option-label">C. The number of neurons in the brain.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="7" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-7"></div>
+                </div>
+            </div>
+            
+            <div id="slide-8" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 9: Bài đọc 8 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The first modern Olympics were held in Athens, Greece, in **1896**. A total of **241 athletes** from **14 nations** competed in 43 events. The revival of the Olympic Games was the brainchild of **Baron Pierre de Coubertin**, a French educator and historian. He founded the International Olympic Committee (IOC) in 1894 to organize the Games and promote international friendship through sport.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Có bao nhiêu quốc gia tham dự Thế vận hội đầu tiên?</p>
+                    <div id="quiz-8-options" class="mb-4">
+                        <input type="radio" name="quiz8" id="q8o1" value="A" class="option-input"><label for="q8o1" class="option-label">A. 14</label>
+                        <input type="radio" name="quiz8" id="q8o2" value="B" class="option-input"><label for="q8o2" class="option-label">B. 241</label>
+                        <input type="radio" name="quiz8" id="q8o3" value="C" class="option-input"><label for="q8o3" class="option-label">C. 43</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="8" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-8"></div>
+                </div>
+            </div>
+
+            <div id="slide-9" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 10: Bài đọc 9 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    The Amazon rainforest is the largest tropical rainforest in the world, covering an area of approximately **5.5 million square kilometres**. It is home to an astonishing array of biodiversity, including over 40,000 plant species, 3,000 types of fish, and 2.5 million insect species. However, the rainforest is under severe threat from deforestation, driven by cattle ranching, agriculture, and logging. This destruction not only leads to habitat loss but also contributes significantly to global climate change, as the forest plays a crucial role in regulating the Earth's climate.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Đoạn văn này chủ yếu đề cập đến vấn đề gì?</p>
+                    <div id="quiz-9-options" class="mb-4">
+                        <input type="radio" name="quiz9" id="q9o1" value="A" class="option-input"><label for="q9o1" class="option-label">A. The incredible biodiversity of the Amazon rainforest.</label>
+                        <input type="radio" name="quiz9" id="q9o2" value="B" class="option-input"><label for="q9o2" class="option-label">B. The causes and consequences of deforestation in the Amazon.</label>
+                        <input type="radio" name="quiz9" id="q9o3" value="C" class="option-input"><label for="q9o3" class="option-label">C. The exact number of fish and insect species in the rainforest.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="9" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-9"></div>
+                </div>
+            </div>
+
+            <div id="slide-10" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 11: Bài đọc 10 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The Nobel Prize is a set of prestigious international awards presented annually in several categories. The prizes were established by the 1895 will of Swedish inventor and chemist **Alfred Nobel**. He specified that the prizes should be awarded to those who, during the preceding year, "have conferred the greatest benefit to humankind." The first Nobel Prizes were awarded in **1901**.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Giải Nobel được trao lần đầu tiên vào năm nào?</p>
+                    <div id="quiz-10-options" class="mb-4">
+                        <input type="radio" name="quiz10" id="q10o1" value="A" class="option-input"><label for="q10o1" class="option-label">A. 1895</label>
+                        <input type="radio" name="quiz10" id="q10o2" value="B" class="option-input"><label for="q10o2" class="option-label">B. 1901</label>
+                        <input type="radio" name="quiz10" id="q10o3" value="C" class="option-input"><label for="q10o3" class="option-label">C. Alfred Nobel</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="10" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-10"></div>
+                </div>
+            </div>
+            
+            <div id="slide-11" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 12: Bài đọc 11 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    The study of the solar system has advanced significantly with the help of space telescopes and planetary probes. These instruments have allowed scientists to observe planets, moons, and asteroids in unprecedented detail, leading to major discoveries about the formation and evolution of our cosmic neighborhood. From the discovery of water on Mars to the exploration of Jupiter's moons, these missions continue to expand our understanding of the universe and our place within it, even in the absence of human space travel.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ý chính của đoạn văn là gì?</p>
+                    <div id="quiz-11-options" class="mb-4">
+                        <input type="radio" name="quiz11" id="q11o1" value="A" class="option-input"><label for="q11o1" class="option-label">A. The importance of space probes and telescopes in advancing our knowledge of the solar system.</label>
+                        <input type="radio" name="quiz11" id="q11o2" value="B" class="option-input"><label for="q11o2" class="option-label">B. The possibility of finding life on Jupiter's moons.</label>
+                        <input type="radio" name="quiz11" id="q11o3" value="C" class="option-input"><label for="q11o3" class="option-label">C. The history of human space travel.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="11" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-11"></div>
+                </div>
+            </div>
+            
+            <div id="slide-12" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 13: Bài đọc 12 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The Great Wall of China is a series of fortifications built across the historical northern borders of ancient Chinese states and Imperial China. It was built to protect against invasions from various nomadic groups. The construction began as early as the 7th century BC and continued for many centuries. The most well-known sections of the wall were built by the **Ming Dynasty** (1368–**1644**). Today, the wall stretches for over **21,196 kilometres**.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Đoạn tường thành Vạn Lý Trường Thành nổi tiếng nhất được xây dựng dưới triều đại nào?</p>
+                    <div id="quiz-12-options" class="mb-4">
+                        <input type="radio" name="quiz12" id="q12o1" value="A" class="option-input"><label for="q12o1" class="option-label">A. The Ming Dynasty</label>
+                        <input type="radio" name="quiz12" id="q12o2" value="B" class="option-input"><label for="q12o2" class="option-label">B. 21,196 kilometres</label>
+                        <input type="radio" name="quiz12" id="q12o3" value="C" class="option-input"><label for="q12o3" class="option-label">C. 7th century BC</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="12" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-12"></div>
+                </div>
+            </div>
+
+            <div id="slide-13" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 14: Bài đọc 13 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    The global economy is currently undergoing a significant transformation, driven by technological innovation and the rise of digital platforms. E-commerce, remote work, and cloud computing have reshaped industries and created new business models. This shift has led to increased productivity and efficiency in some sectors, but it has also exacerbated inequality, with low-skilled workers facing job insecurity. Governments and businesses are now exploring new strategies to adapt to this changing landscape and ensure a more inclusive future.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Nội dung chính của đoạn văn là gì?</p>
+                    <div id="quiz-13-options" class="mb-4">
+                        <input type="radio" name="quiz13" id="q13o1" value="A" class="option-input"><label for="q13o1" class="option-label">A. The impact of new technology on the global economy, both positive and negative.</label>
+                        <input type="radio" name="quiz13" id="q13o2" value="B" class="option-input"><label for="q13o2" class="option-label">B. The challenges of remote work and cloud computing.</label>
+                        <input type="radio" name="quiz13" id="q13o3" value="C" class="option-input"><label for="q13o3" class="option-label">C. The role of governments in supporting e-commerce.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="13" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-13"></div>
+                </div>
+            </div>
+            
+            <div id="slide-14" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 15: Bài đọc 14 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The first successful hot air balloon flight with human passengers took place on **November 21, 1783**, in Paris, France. The balloon, created by the Montgolfier brothers, carried two passengers, **Jean-François Pilâtre de Rozier** and **François Laurent d'Arlandes**, on a 25-minute flight. This event, which took place in front of a massive crowd, marked the beginning of manned aviation and inspired future inventors to take to the skies.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Cuộc bay khinh khí cầu đầu tiên chở người diễn ra ở đâu?</p>
+                    <div id="quiz-14-options" class="mb-4">
+                        <input type="radio" name="quiz14" id="q14o1" value="A" class="option-input"><label for="q14o1" class="option-label">A. Paris, France</label>
+                        <input type="radio" name="quiz14" id="q14o2" value="B" class="option-input"><label for="q14o2" class="option-label">B. Montgolfier brothers</label>
+                        <input type="radio" name="quiz14" id="q14o3" value="C" class="option-input"><label for="q14o3" class="option-label">C. November 21, 1783</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="14" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-14"></div>
+                </div>
+            </div>
+
+            <div id="slide-15" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 16: Bài đọc 15 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    The human memory is not a single, unified system but is composed of several distinct types, each with its own characteristics. For example, short-term memory holds a small amount of information for a brief period, while long-term memory can store vast amounts of information indefinitely. Within long-term memory, we have explicit memory (conscious recall of facts and events) and implicit memory (unconscious skills and habits). Understanding these different systems is key to unlocking the mysteries of how we learn and remember.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ý chính của đoạn văn là gì?</p>
+                    <div id="quiz-15-options" class="mb-4">
+                        <input type="radio" name="quiz15" id="q15o1" value="A" class="option-input"><label for="q15o1" class="option-label">A. The difference between short-term and long-term memory.</label>
+                        <input type="radio" name="quiz15" id="q15o2" value="B" class="option-input"><label for="q15o2" class="option-label">B. The various types and systems of human memory.</label>
+                        <input type="radio" name="quiz15" id="q15o3" value="C" class="option-input"><label for="q15o3" class="option-label">C. The process of how we learn and remember.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="15" data-answer="B">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-15"></div>
+                </div>
+            </div>
+
+            <div id="slide-16" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 17: Bài đọc 16 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The modern electric car was pioneered by Hungarian inventor **Ányos Jedlik** in **1828**, who built a small-scale model powered by an electric motor. The first commercially successful electric car was built by **Thomas Parker** in **1884**. Although electric cars were popular in the late 19th and early 20th centuries, they largely disappeared from the market due to the rise of gasoline-powered vehicles.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Chiếc xe điện thương mại đầu tiên được chế tạo vào năm nào?</p>
+                    <div id="quiz-16-options" class="mb-4">
+                        <input type="radio" name="quiz16" id="q16o1" value="A" class="option-input"><label for="q16o1" class="option-label">A. 1828</label>
+                        <input type="radio" name="quiz16" id="q16o2" value="B" class="option-input"><label for="q16o2" class="option-label">B. Thomas Parker</label>
+                        <input type="radio" name="quiz16" id="q16o3" value="C" class="option-input"><label for="q16o3" class="option-label">C. 1884</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="16" data-answer="C">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-16"></div>
+                </div>
+            </div>
+
+            <div id="slide-17" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 18: Bài đọc 17 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    Genetically modified organisms (GMOs) are living things whose genetic material has been artificially manipulated in a laboratory through genetic engineering. This is often done to introduce a new trait, such as resistance to pests or a higher nutritional value. While supporters argue that GMOs can increase crop yields and help feed a growing global population, critics voice concerns about potential health risks, environmental impact, and the long-term effects on biodiversity. The debate over GMOs is complex, highlighting the trade-offs between scientific innovation and public apprehension.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ý chính của đoạn văn là gì?</p>
+                    <div id="quiz-17-options" class="mb-4">
+                        <input type="radio" name="quiz17" id="q17o1" value="A" class="option-input"><label for="q17o1" class="option-label">A. The definition of GMOs and the ongoing debate surrounding their use.</label>
+                        <input type="radio" name="quiz17" id="q17o2" value="B" class="option-input"><label for="q17o2" class="option-label">B. The specific health risks associated with GMOs.</label>
+                        <input type="radio" name="quiz17" id="q17o3" value="C" class="option-input"><label for="q17o3" class="option-label">C. The process of genetic engineering in a laboratory.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="17" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-17"></div>
+                </div>
+            </div>
+
+            <div id="slide-18" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 19: Bài đọc 18 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The United Nations (UN) is an intergovernmental organization that aims to maintain international peace and security, develop friendly relations among nations, and achieve international cooperation. The UN was founded on **October 24, 1945**, with its headquarters in New York City. Its official languages are Arabic, Chinese, English, French, Russian, and Spanish, and its membership has grown from **51 founding members** to 193 member states today.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Trụ sở của Liên Hợp Quốc nằm ở đâu?</p>
+                    <div id="quiz-18-options" class="mb-4">
+                        <input type="radio" name="quiz18" id="q18o1" value="A" class="option-input"><label for="q18o1" class="option-label">A. October 24, 1945</label>
+                        <input type="radio" name="quiz18" id="q18o2" value="B" class="option-input"><label for="q18o2" class="option-label">B. 51 founding members</label>
+                        <input type="radio" name="quiz18" id="q18o3" value="C" class="option-input"><label for="q18o3" class="option-label">C. New York City</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="18" data-answer="C">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-18"></div>
+                </div>
+            </div>
+            
+            <div id="slide-19" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 20: Bài đọc 19 (Skimming)</h2>
+                <p class="slide-content font-semibold text-blue-800">Đọc lướt đoạn văn để tìm ý chính.</p>
+                <div class="reading-passage">
+                    Global warming, the long-term heating of Earth's climate system, has become one of the most pressing issues of our time. It is primarily caused by human activities, especially the burning of fossil fuels, which increases greenhouse gas concentrations in the atmosphere. The consequences are far-reaching, including rising sea levels, extreme weather events, and a loss of biodiversity. Efforts to combat global warming involve a transition to renewable energy and the implementation of international agreements, such as the Paris Agreement, to reduce emissions.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Ý chính của đoạn văn là gì?</p>
+                    <div id="quiz-19-options" class="mb-4">
+                        <input type="radio" name="quiz19" id="q19o1" value="A" class="option-input"><label for="q19o1" class="option-label">A. The causes, effects, and solutions for global warming.</label>
+                        <input type="radio" name="quiz19" id="q19o2" value="B" class="option-input"><label for="q19o2" class="option-label">B. The details of the Paris Agreement.</label>
+                        <input type="radio" name="quiz19" id="q19o3" value="C" class="option-input"><label for="q19o3" class="option-label">C. The difference between global warming and climate change.</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="19" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-19"></div>
+                </div>
+            </div>
+
+            <div id="slide-20" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 21: Bài đọc 20 (Scanning)</h2>
+                <p class="slide-content font-semibold text-blue-800">Dùng kỹ năng scanning để tìm thông tin cụ thể.</p>
+                <div class="reading-passage">
+                    The discovery of the structure of DNA by **James Watson and Francis Crick** in **1953** is considered one of the most important scientific breakthroughs of the 20th century. Their model, known as the double helix, explained how genetic information is stored and copied. The breakthrough was based on the work of many other scientists, including **Rosalind Franklin** and **Maurice Wilkins**, and laid the foundation for modern genetics and biotechnology.
+                </div>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Câu hỏi: Cấu trúc DNA được khám phá vào năm nào?</p>
+                    <div id="quiz-20-options" class="mb-4">
+                        <input type="radio" name="quiz20" id="q20o1" value="A" class="option-input"><label for="q20o1" class="option-label">A. 1953</label>
+                        <input type="radio" name="quiz20" id="q20o2" value="B" class="option-input"><label for="q20o2" class="option-label">B. 20th century</label>
+                        <input type="radio" name="quiz20" id="q20o3" value="C" class="option-input"><label for="q20o3" class="option-label">C. James Watson and Francis Crick</label>
+                    </div>
+                    <div class="flex justify-center gap-4">
+                        <button class="button quiz-check-button" data-quiz-id="20" data-answer="A">Kiểm Tra</button>
+                    </div>
+                    <div class="feedback-message hidden" id="feedback-20"></div>
+                </div>
+            </div>
+
+            <div id="final-screen" class="lesson-slide hidden">
+                <h2 class="slide-title">Hoàn Thành Bài Giảng!</h2>
+                <p class="final-message">🎉 Chúc mừng! Bạn đã hoàn thành 20 bài luyện tập Skimming và Scanning trong IELTS Reading.</p>
+                <button id="restart-lesson-button" class="button restart-button w-full mt-8">Học Lại Bài Giảng</button>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center mt-8">
+            <button id="prev-slide-button" class="button lesson-nav-button" disabled>Slide Trước</button>
+            <span id="slide-indicator" class="text-lg font-semibold text-gray-700">Slide 1 / 20</span>
+            <button id="next-slide-button" class="button lesson-nav-button">Slide Tiếp Theo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.lesson-slide');
+        const prevButton = document.getElementById('prev-slide-button');
+        const nextButton = document.getElementById('next-slide-button');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const restartLessonButton = document.getElementById('restart-lesson-button');
+        const totalLessonSlides = slides.length - 1;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                }
+            });
+
+            prevButton.disabled = (index === 0);
+            
+            if (index < totalLessonSlides) {
+                nextButton.classList.remove('hidden');
+            } else {
+                nextButton.classList.add('hidden');
+            }
+
+            if (index < totalLessonSlides) {
+                slideIndicator.textContent = `Slide ${index + 1} / ${totalLessonSlides}`;
+            } else {
+                slideIndicator.textContent = `Hoàn thành!`;
+            }
+        }
+
+        prevButton.addEventListener('click', () => {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentSlideIndex < totalLessonSlides) {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        restartLessonButton.addEventListener('click', () => {
+            currentSlideIndex = 0;
+            showSlide(currentSlideIndex);
+            document.querySelectorAll('.interactive-section input').forEach(input => {
+                input.disabled = false;
+                input.checked = false;
+            });
+            document.querySelectorAll('.feedback-message').forEach(feedback => {
+                feedback.classList.add('hidden');
+                feedback.textContent = '';
+                feedback.classList.remove('feedback-correct', 'feedback-incorrect');
+            });
+            document.querySelectorAll('.quiz-check-button').forEach(button => {
+                button.disabled = true;
+                button.classList.remove('hidden');
+            });
+        });
+
+        document.querySelectorAll('.quiz-check-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const quizId = e.target.dataset.quizId;
+                const correctAnswer = e.target.dataset.answer;
+                const feedbackDiv = document.getElementById(`feedback-${quizId}`);
+                const selectedOption = document.querySelector(`input[name="quiz${quizId}"]:checked`);
+                
+                feedbackDiv.classList.remove('hidden', 'feedback-correct', 'feedback-incorrect');
+                
+                if (selectedOption && selectedOption.value === correctAnswer) {
+                    feedbackDiv.classList.add('feedback-correct');
+                    feedbackDiv.textContent = 'Chính xác! 🎉';
+                    
+                    e.target.disabled = true;
+                    setTimeout(() => {
+                        currentSlideIndex++;
+                        showSlide(currentSlideIndex);
+                    }, 1500);
+                } else {
+                    feedbackDiv.classList.add('feedback-incorrect');
+                    feedbackDiv.textContent = 'Chưa đúng, hãy thử lại!';
+                }
+            });
+        });
+
+        document.querySelectorAll('.interactive-section input[type="radio"]').forEach(input => {
+            input.addEventListener('change', (e) => {
+                const quizId = e.target.name.replace('quiz', '');
+                const checkButton = document.querySelector(`.quiz-check-button[data-quiz-id="${quizId}"]`);
+                if (checkButton) {
+                    checkButton.disabled = false;
+                }
+            });
+        });
+
+        // Khởi tạo ban đầu, vô hiệu hóa nút kiểm tra
+        document.querySelectorAll('.quiz-check-button').forEach(button => {
+            button.disabled = true;
+        });
+
+        showSlide(currentSlideIndex);
+    </script>
+</body>
+</html>
